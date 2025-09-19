@@ -7,3 +7,7 @@
 /build
 /captures
 .externalNativeBuild
+.idea
+/app/debug/
+/app/release/
+.vscode
